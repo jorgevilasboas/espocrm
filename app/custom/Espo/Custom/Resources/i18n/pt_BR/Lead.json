@@ -1,0 +1,36 @@
+{
+    "options": {
+        "source": {
+            "": "",
+            "Call": "Ligação",
+            "Email": "E-mail",
+            "Existing Customer": "Cliente Existente",
+            "Partner": "Parceiro",
+            "Public Relations": "Relacionamento",
+            "Web Site": "Website",
+            "Campaign": "Campanha",
+            "Other": "Outro",
+            "Contact": "Contato Existente"
+        },
+        "status": {
+            "New": "Não Contatado",
+            "Assigned": "Respondeu",
+            "In Process": "Contato Feito",
+            "Converted": "Convertido",
+            "Recycled": "Aguardando retorno",
+            "Dead": "Fechado",
+            "Call Marcada": "Call Marcada",
+            "Follow up": "Follow up"
+        },
+        "cTemperatua": {
+            "🔵 Frio": "🔵 Frio",
+            "🟡 Morno": "🟡 Morno",
+            "🔴 Quente": "🔴 Quente",
+            "🔥 Super quente": "🔥 Super quente"
+        }
+    },
+    "fields": {
+        "cTemperatua": "Temperatura",
+        "streamUpdatedAt": "Ultima Atualização"
+    }
+}

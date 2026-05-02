@@ -1,0 +1,6 @@
+.env
+.env.*
+db/
+data/
+logs/
+.DS_Store

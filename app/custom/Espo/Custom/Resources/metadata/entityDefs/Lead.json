@@ -1,0 +1,73 @@
+{
+    "fields": {
+        "source": {
+            "options": [
+                "",
+                "Call",
+                "Email",
+                "Existing Customer",
+                "Partner",
+                "Public Relations",
+                "Web Site",
+                "Campaign",
+                "Other",
+                "Contact"
+            ],
+            "style": {
+                "": null,
+                "Call": null,
+                "Email": null,
+                "Existing Customer": null,
+                "Partner": null,
+                "Public Relations": null,
+                "Web Site": null,
+                "Campaign": null,
+                "Other": null,
+                "Contact": null
+            }
+        },
+        "status": {
+            "style": {
+                "New": null,
+                "Assigned": null,
+                "In Process": "primary",
+                "Converted": "success",
+                "Recycled": "info",
+                "Dead": "info",
+                "Call Marcada": "warning",
+                "Follow up": "warning"
+            },
+            "options": [
+                "New",
+                "Assigned",
+                "In Process",
+                "Converted",
+                "Recycled",
+                "Dead",
+                "Call Marcada",
+                "Follow up"
+            ]
+        },
+        "cTemperatua": {
+            "type": "enum",
+            "options": [
+                "🔵 Frio",
+                "🟡 Morno",
+                "🔴 Quente",
+                "🔥 Super quente"
+            ],
+            "style": {
+                "🔵 Frio": null,
+                "🟡 Morno": null,
+                "🔴 Quente": null,
+                "🔥 Super quente": null
+            },
+            "default": "🔵 Frio",
+            "maxLength": 100,
+            "isCustom": true
+        },
+        "streamUpdatedAt": {
+            "minuteStep": 30
+        }
+    }
+}
